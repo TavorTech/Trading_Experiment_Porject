@@ -1,0 +1,28 @@
+day1:
+
+FFT Predicted Peak: Value = 4570.40, Time = 2026-05-19 07:00:00+03:00  [Not aligned: daily=False weekly=False]
+Wavelet Predicted Peak: Value = 4589.70, Time = 2026-05-19 19:00:00+03:00  [Not aligned: daily=False weekly=False]
+
+day2:
+
+FFT Predicted Peak: Value = 4793.78, Time = 2026-05-20 11:00:00+03:00  [Not aligned: daily=False weekly=False]
+Wavelet Predicted Peak: Value = 4779.95, Time = 2026-05-20 09:00:00+03:00  [Not aligned: daily=False weekly=False]
+
+day3: [1 day after detection +70 20:38 GMT+3]
+FFT Predicted Valley: Value = 4419.25, Time = 2026-05-21 05:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4427.65, Time = 2026-05-21 02:00:00+03:00  [Aligned with daily=False weekly=False]
+
+day4:
+FFT Predicted Peak: Value = 4641.82, Time = 2026-05-21 21:00:00+03:00  [Not aligned: daily=False weekly=False]
+Wavelet Predicted Peak: Value = 4620.66, Time = 2026-05-21 17:00:00+03:00  [Not aligned: daily=False weekly=False]
+day4.5:
+FFT Predicted Peak: Value = 4857.07, Time = 2026-05-22 04:00:00+03:00  [Not aligned: daily=False weekly=False]
+Wavelet Predicted Peak: Value = 4803.71, Time = 2026-05-21 23:00:00+03:00  [Not aligned: daily=False weekly=False]
+
+day5:(current:4512)
+FFT Predicted Valley: Value = 4389.17, Time = 2026-05-22 23:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4410.92, Time = 2026-05-22 18:00:00+03:00  [Aligned with daily=False weekly=False]
+
+day6:(current:4526 22/5 6 am israel) - noticed same value coming up twice (4419 at first valley prediciton on day 3, now 4420 on day 6)
+FFT Predicted Valley: Value = 4420.81, Time = 2026-05-25 13:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4438.19, Time = 2026-05-25 08:00:00+03:00  [Aligned with daily=False weekly=False]

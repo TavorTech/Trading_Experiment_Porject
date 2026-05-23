@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+gold_env/
+env/
+venv/
+.venv/
+
+# Jupyter / outputs
+.ipynb_checkpoints
+*.ipynb
+
+# Editor
+.vscode/
+.DS_Store
+
+# Secrets / local configs
+.env
+secrets.json
+
+# Large data / models
+data/
+models/
