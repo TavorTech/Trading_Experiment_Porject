@@ -138,24 +138,35 @@ predicted_time = None
 
 def get_future_trading_time(start_time, candle_offset):
     """
-    Generates a continuous timeline of hourly market candles, 
-    skipping weekend gaps completely.
+    Return the Timestamp that is `candle_offset` market-hours after (including) start_time.
+    Skips weekend market closure (Fri 22:00 UTC -> Sun 22:00 UTC).
     """
-    # Generate plenty of hourly timestamps to cover the prediction horizon
-    # 3 options for safety margin over the offset
-    raw_range = pd.date_range(start=start_time, periods=candle_offset * 3, freq='h')
-    
-    # Filter out weekend hours when the market is fully closed
-    # Standard Forex/Gold market close: Friday 22:00 UTC to Sunday 22:00 UTC
-    # Adjust the hours below if your dataset uses local time (like Israel Time)
-    valid_market_hours = raw_range[
-        ~((raw_range.weekday == 4) & (raw_range.hour >= 22)) & # After Friday 10pm UTC
-        ~(raw_range.weekday == 5) &                           # All Saturday
-        ~((raw_range.weekday == 6) & (raw_range.hour < 22))    # Before Sunday 10pm UTC
-    ]
-    
-    # Return the timestamp matching the precise candle offset
-    return valid_market_hours[candle_offset]
+    if candle_offset is None or candle_offset < 0:
+        return None
+
+    start = pd.Timestamp(start_time)  # preserve tzinfo if present
+    valid = []
+    cur = start
+    # safety cap to avoid infinite loops on bad inputs
+    max_iter = int(max(1000, candle_offset * 10 + 100))
+    it = 0
+
+    while len(valid) <= candle_offset and it < max_iter:
+        # closed periods:
+        # - Friday (4) after 22:00 UTC
+        # - all Saturday (5)
+        # - Sunday (6) before 22:00 UTC
+        if not ((cur.weekday() == 4 and cur.hour >= 22) or
+                (cur.weekday() == 5) or
+                (cur.weekday() == 6 and cur.hour < 22)):
+            valid.append(cur)
+        cur = cur + pd.Timedelta(hours=1)
+        it += 1
+
+    if len(valid) <= candle_offset:
+        # fallback: naive linear mapping if we couldn't generate enough valid hours
+        return start + pd.Timedelta(hours=candle_offset)
+    return valid[candle_offset]
 # avoid divide-by-zero
 if abs(current_acceleration) > 1e-8:
 

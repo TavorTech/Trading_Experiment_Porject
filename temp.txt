@@ -26,3 +26,7 @@ Wavelet Predicted Valley: Value = 4410.92, Time = 2026-05-22 18:00:00+03:00  [Al
 day6:(current:4526 22/5 6 am israel) - noticed same value coming up twice (4419 at first valley prediciton on day 3, now 4420 on day 6)
 FFT Predicted Valley: Value = 4420.81, Time = 2026-05-25 13:00:00+03:00  [Aligned with daily=False weekly=False]
 Wavelet Predicted Valley: Value = 4438.19, Time = 2026-05-25 08:00:00+03:00  [Aligned with daily=False weekly=False]
+
+day7:(4523.2) market closed weekend
+FFT Predicted Peak: Value = 4533.05, Time = 2026-05-25 20:00:00+03:00  [Not aligned: daily=False weekly=False]
+Wavelet Predicted Peak: Value = 4534.76, Time = 2026-05-25 22:00:00+03:00  [Not aligned: daily=False weekly=False]
