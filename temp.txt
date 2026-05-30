@@ -30,3 +30,11 @@ Wavelet Predicted Valley: Value = 4438.19, Time = 2026-05-25 08:00:00+03:00  [Al
 day7:(4523.2) market closed weekend
 FFT Predicted Peak: Value = 4533.05, Time = 2026-05-25 20:00:00+03:00  [Not aligned: daily=False weekly=False]
 Wavelet Predicted Peak: Value = 4534.76, Time = 2026-05-25 22:00:00+03:00  [Not aligned: daily=False weekly=False]
+
+day9: (4480)
+FFT Predicted Valley: Value = 4437.82, Time = 2026-05-28 06:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4411.81, Time = 2026-05-28 13:00:00+03:00  [Aligned with daily=False weekly=False]
+
+end week 2:(4569.9)
+FFT Predicted Valley: Value = 4541.29, Time = 2026-06-01 08:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4383.87, Time = 2026-06-02 11:00:00+03:00  [Aligned with daily=False weekly=False]

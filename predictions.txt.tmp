@@ -1,2 +1,2 @@
-FFT Predicted Peak: Value = 4533.05, Time = 2026-05-25 20:00:00+03:00  [Not aligned: daily=False weekly=False]
-Wavelet Predicted Peak: Value = 4534.76, Time = 2026-05-25 22:00:00+03:00  [Not aligned: daily=False weekly=False]
+FFT Predicted Valley: Value = 4541.29, Time = 2026-06-01 08:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4383.87, Time = 2026-06-02 11:00:00+03:00  [Aligned with daily=False weekly=False]
