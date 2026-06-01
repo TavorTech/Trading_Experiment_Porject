@@ -38,3 +38,7 @@ Wavelet Predicted Valley: Value = 4411.81, Time = 2026-05-28 13:00:00+03:00  [Al
 end week 2:(4569.9)
 FFT Predicted Valley: Value = 4541.29, Time = 2026-06-01 08:00:00+03:00  [Aligned with daily=False weekly=False]
 Wavelet Predicted Valley: Value = 4383.87, Time = 2026-06-02 11:00:00+03:00  [Aligned with daily=False weekly=False]
+
+start week3:(4561.6)
+FFT Predicted Valley: Value = 4565.21, Time = 2026-06-01 13:00:00+03:00  [Aligned with daily=False weekly=False]
+Wavelet Predicted Valley: Value = 4531.92, Time = 2026-06-02 06:00:00+03:00  [Aligned with daily=False weekly=False]
